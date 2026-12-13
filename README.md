@@ -1,3 +1,9 @@
+# Harinandan J V
+
+I'm a systems developer from Trivandrum, Kerala. I co-founded [AxeomLabs](https://www.axeomlabs.in/founders) with Abhishek A S. As CEO, I lead product development and strategy for our robotics work.
+
+[harinandan.in](https://www.harinandan.in/) · [Projects](https://www.harinandan.in/projects/) · [About me](https://www.harinandan.in/about/)
+
 ```bash
 $ cat harinandan.profile
 # -----------------------------------------------
@@ -5,8 +11,8 @@ $ cat harinandan.profile
 # Alias   : awesomesno
 # Age     : 18
 # Loc     : Kerala, India
-# Orgs    : AxeomLabs  |  The Shadow Company
-# URL     : harinandan.in
+# Role    : Co-founder & CEO, AxeomLabs
+# URL     : https://www.harinandan.in/
 # Status  : Debugging 6 impossible projects at 2am
 # -----------------------------------------------
 # Recent activity:
@@ -47,8 +53,6 @@ $
 I'm self-taught. No cs degree, no bootcamp, no roadmap. I just started building things that seemed too hard and kept going until they weren't.
 
 I write operating systems from bare metal, binary translators for x64 executables, game engines from scratch, physics simulators, smart home automation systems, and apparently also robotic arms that respond to hand gestures. Not for work. Just because I want to understand how everything works at the lowest possible level. If I can't build it from scratch, I don't feel like I really understand it.
-
-I run **AxeomLabs** (proprietary systems, research-grade software) and **The Shadow Company** (a tech collective for people who actually build things). Both are real. Both are active. Both have more going on than is public right now.
 
 ---
 
@@ -149,7 +153,7 @@ DONE:
 [x]  made a robotic arm respond to hand gestures via computer vision
 [x]  built a physics sim where objects generate sound from their material
 [x]  shipped an encrypted notes app with zero external dependencies
-[x]  started a proprietary software lab  (AxeomLabs)
+[x]  co-founded a robotics company       (AxeomLabs)
 [x]  started a tech collective           (The Shadow Company)
 
 STILL COOKING:
@@ -211,7 +215,7 @@ Most people wait until they're "ready" to start something hard. I don't think th
 ## find me
 
 <p align="center">
-  <a href="https://harinandan.in">
+  <a href="https://www.harinandan.in/">
     <img src="https://img.shields.io/badge/harinandan.in-website-39FF14?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=0d0d0d" />
   </a>
   <a href="https://in.linkedin.com/in/snox">
