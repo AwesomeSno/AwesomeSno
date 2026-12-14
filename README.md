@@ -1,6 +1,6 @@
 # Harinandan J V
 
-I'm a systems developer from Trivandrum, Kerala. I co-founded [AxeomLabs](https://www.axeomlabs.in/founders) with Abhishek A S. As CEO, I lead product development and strategy for our robotics work.
+I'm the co-founder and CEO of [AxeomLabs](https://www.axeomlabs.in/founders). I started the company with Abhishek A S and lead product development and strategy.
 
 [harinandan.in](https://www.harinandan.in/) · [Projects](https://www.harinandan.in/projects/) · [About me](https://www.harinandan.in/about/)
 
